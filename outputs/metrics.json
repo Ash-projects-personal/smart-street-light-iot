@@ -1,0 +1,19 @@
+{
+  "repo": "smart-street-light-iot",
+  "input": "SIMULATED sensor stream generated in src/simulate.py with a fixed seed. No hardware was attached. Behaviour numbers below are the real measured response of the control logic to that stream.",
+  "samples": 7200,
+  "sample_rate": "1 per second, 2 simulated hours",
+  "vehicle_passes_scripted": 14,
+  "panic_presses_scripted": 2,
+  "seconds_in_state": {
+    "baseline": 7094,
+    "vehicle": 86,
+    "panic": 20
+  },
+  "pct_time_at_full_brightness": 1.47,
+  "pct_time_at_baseline": 98.53,
+  "state_transitions": 32,
+  "alerts_sent": 2,
+  "mean_pwm_duty_pct": 30.84,
+  "note": "Mean PWM duty is a brightness figure, not an energy measurement. The share of the night a real road spends empty, LED driver losses, and sensor power all change real energy use, and none of that was measured. No energy saving percentage is claimed."
+}
